@@ -11,7 +11,7 @@ document.addEventListener("DOMContentLoaded", function () {
 
     let isValid = true;
     let messages = [];
-
+""
     if (username.length < 3) {
       isValid = false;
       messages.push("Username must be at least 3 characters long.");
